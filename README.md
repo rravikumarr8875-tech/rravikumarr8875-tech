@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Ravi Kumar 👋
 
-<!--
-**rravikumarr8875-tech/rravikumarr8875-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer 💻
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner Frontend Developer passionate about building modern and responsive websites.
+
+🚀 My Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+
+🌱 Currently Learning
+
+- Advanced JavaScript
+- Frontend Development
+- Git & GitHub
+
+🎯 My Goals
+
+- Build professional websites.
+- Improve my coding skills.
+- Become a skilled Frontend Developer.
+
+📫 Connect With Me
+
+- GitHub: "My GitHub Profile" (https://github.com/rravikumarr8875-tech)
+
+---
+
+⭐ Thanks for visiting my profile!
